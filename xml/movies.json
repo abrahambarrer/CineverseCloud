@@ -1,0 +1,544 @@
+[
+  {
+    "_id": "MOV-02",
+    "title": "The Odyssey",
+    "distributor": "Universal Pictures",
+    "director": "Christopher Nolan",
+    "year": 2026,
+    "classification": "PG-13",
+    "rating": 8.5,
+    "runtime": 165,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "cast": [
+      {
+        "name": "Matt Damon",
+        "role": {
+          "character": "Odysseus",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Tom Holland",
+        "role": {
+          "character": "Telemachus",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Anne Hathaway",
+        "role": {
+          "character": "Penelope",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Zendaya",
+        "role": {
+          "character": "Athena",
+          "role_type": "Support"
+        }
+      }
+    ],
+    "tech_specifications": {
+      "resolution": "4K-UHD",
+      "audio_tracks": [
+        "en-US",
+        "es-MX"
+      ],
+      "subtitles": [
+        "en-US"
+      ]
+    }
+  },
+  {
+    "_id": "MOV-10",
+    "title": "Oppenheimer",
+    "distributor": "Universal Pictures",
+    "director": "Christopher Nolan",
+    "year": 2023,
+    "classification": "R",
+    "rating": 8.3,
+    "runtime": 180,
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "cast": [
+      {
+        "name": "Cillian Murphy",
+        "role": {
+          "character": "J. Robert Oppenheimer",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Emily Blunt",
+        "role": {
+          "character": "Kitty Oppenheimer",
+          "role_type": "Support"
+        }
+      },
+      {
+        "name": "Matt Damon",
+        "role": {
+          "character": "Leslie Groves",
+          "role_type": "Support"
+        }
+      },
+      {
+        "name": "Robert Downey Jr.",
+        "role": {
+          "character": "Lewis Strauss",
+          "role_type": "Support"
+        }
+      }
+    ],
+    "tech_specifications": {
+      "resolution": "4K-HDR",
+      "audio_tracks": [
+        "en-US",
+        "es-MX"
+      ],
+      "subtitles": [
+        "en-US"
+      ]
+    }
+  },
+  {
+    "_id": "MOV-08",
+    "title": "Parasite",
+    "distributor": "CJ Entertainment",
+    "director": "Bong Joon-ho",
+    "year": 2019,
+    "classification": "R",
+    "rating": 8.5,
+    "runtime": 132,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "cast": [
+      {
+        "name": "Song Kang-ho",
+        "role": {
+          "character": "Kim Ki-taek",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Lee Sun-kyun",
+        "role": {
+          "character": "Park Dong-ik",
+          "role_type": "Support"
+        }
+      },
+      {
+        "name": "Cho Yeo-jeong",
+        "role": {
+          "character": "Choi Yeon-gyo",
+          "role_type": "Support"
+        }
+      },
+      {
+        "name": "Choi Woo-shik",
+        "role": {
+          "character": "Kim Ki-woo",
+          "role_type": "Lead"
+        }
+      }
+    ],
+    "tech_specifications": {
+      "resolution": "4K-HDR",
+      "audio_tracks": [
+        "ko-KR",
+        "es-MX"
+      ],
+      "subtitles": [
+        "en-US"
+      ]
+    }
+  },
+  {
+    "_id": "MOV-14",
+    "title": "Whiplash",
+    "distributor": "Sony Pictures Classics",
+    "director": "Damien Chazelle",
+    "year": 2014,
+    "classification": "R",
+    "rating": 8.5,
+    "runtime": 106,
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "cast": [
+      {
+        "name": "Miles Teller",
+        "role": {
+          "character": "Andrew Neiman",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "J.K. Simmons",
+        "role": {
+          "character": "Terence Fletcher",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Paul Reiser",
+        "role": {
+          "character": "Jim Neiman",
+          "role_type": "Support"
+        }
+      },
+      {
+        "name": "Melissa Benoist",
+        "role": {
+          "character": "Nicole",
+          "role_type": "Support"
+        }
+      }
+    ],
+    "tech_specifications": {
+      "resolution": "4K-HDR",
+      "audio_tracks": [
+        "en-US",
+        "es-MX"
+      ],
+      "subtitles": [
+        "en-US"
+      ]
+    }
+  },
+  {
+    "_id": "MOV-07",
+    "title": "Inception",
+    "distributor": "Warner Bros",
+    "director": "Christopher Nolan",
+    "year": 2010,
+    "classification": "PG-13",
+    "rating": 8.8,
+    "runtime": 148,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "cast": [
+      {
+        "name": "Leonardo DiCaprio",
+        "role": {
+          "character": "Dom Cobb",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Joseph Gordon-Levitt",
+        "role": {
+          "character": "Arthur",
+          "role_type": "Support"
+        }
+      },
+      {
+        "name": "Elliot Page",
+        "role": {
+          "character": "Ariadne",
+          "role_type": "Support"
+        }
+      },
+      {
+        "name": "Tom Hardy",
+        "role": {
+          "character": "Eames",
+          "role_type": "Support"
+        }
+      }
+    ],
+    "tech_specifications": {
+      "resolution": "4K-HDR",
+      "audio_tracks": [
+        "en-US",
+        "es-MX"
+      ],
+      "subtitles": [
+        "en-US"
+      ]
+    }
+  },
+  {
+    "_id": "MOV-06",
+    "title": "The Butterfly Effect",
+    "distributor": "New Line Cinema",
+    "director": "Eric Bress",
+    "year": 2004,
+    "classification": "R",
+    "rating": 7.6,
+    "runtime": 113,
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "cast": [
+      {
+        "name": "Ashton Kutcher",
+        "role": {
+          "character": "Evan Treborn",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Amy Smart",
+        "role": {
+          "character": "Kayleigh Miller",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Melora Walters",
+        "role": {
+          "character": "Andrea Treborn",
+          "role_type": "Support"
+        }
+      },
+      {
+        "name": "Elden Henson",
+        "role": {
+          "character": "Lenny Kagan",
+          "role_type": "Support"
+        }
+      }
+    ],
+    "tech_specifications": {
+      "resolution": "1080p-FHD",
+      "audio_tracks": [
+        "en-US",
+        "es-MX"
+      ],
+      "subtitles": [
+        "en-US"
+      ]
+    }
+  },
+  {
+    "_id": "MOV-03",
+    "title": "Toy Story",
+    "distributor": "Buena Vista Pictures",
+    "director": "John Lasseter",
+    "year": 1995,
+    "classification": "G",
+    "rating": 8.3,
+    "runtime": 81,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "cast": [
+      {
+        "name": "Tom Hanks",
+        "role": {
+          "character": "Woody",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Tim Allen",
+        "role": {
+          "character": "Buzz Lightyear",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Don Rickles",
+        "role": {
+          "character": "Mr. Potato Head",
+          "role_type": "Support"
+        }
+      },
+      {
+        "name": "Jim Varney",
+        "role": {
+          "character": "Slinky Dog",
+          "role_type": "Support"
+        }
+      }
+    ],
+    "tech_specifications": {
+      "resolution": "4K-UHD",
+      "audio_tracks": [
+        "en-US",
+        "es-MX"
+      ],
+      "subtitles": [
+      ]
+    }
+  },
+  {
+    "_id": "MOV-13",
+    "title": "Home Alone",
+    "distributor": "20th Century Fox",
+    "director": "Chris Columbus",
+    "year": 1990,
+    "classification": "PG",
+    "rating": 7.7,
+    "runtime": 103,
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "cast": [
+      {
+        "name": "Macaulay Culkin",
+        "role": {
+          "character": "Kevin McCallister",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Joe Pesci",
+        "role": {
+          "character": "Harry Lyme",
+          "role_type": "Support"
+        }
+      },
+      {
+        "name": "Daniel Stern",
+        "role": {
+          "character": "Marv Murchins",
+          "role_type": "Support"
+        }
+      },
+      {
+        "name": "Catherine O'Hara",
+        "role": {
+          "character": "Kate McCallister",
+          "role_type": "Support"
+        }
+      }
+    ],
+    "tech_specifications": {
+      "resolution": "4K-UHD",
+      "audio_tracks": [
+        "en-US",
+        "es-MX"
+      ],
+      "subtitles": [
+        "en-US"
+      ]
+    }
+  },
+  {
+    "_id": "MOV-04",
+    "title": "The Terminator",
+    "distributor": "Orion Pictures",
+    "director": "James Cameron",
+    "year": 1984,
+    "classification": "R",
+    "rating": 8.1,
+    "runtime": 107,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "cast": [
+      {
+        "name": "Arnold Schwarzenegger",
+        "role": {
+          "character": "The Terminator",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Linda Hamilton",
+        "role": {
+          "character": "Sarah Connor",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Michael Biehn",
+        "role": {
+          "character": "Kyle Reese",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Paul Winfield",
+        "role": {
+          "character": "Lt. Ed Traxler",
+          "role_type": "Support"
+        }
+      }
+    ],
+    "tech_specifications": {
+      "resolution": "4K-UHD",
+      "audio_tracks": [
+        "en-US",
+        "es-MX"
+      ],
+      "subtitles": [
+      ]
+    }
+  },
+  {
+    "_id": "MOV-01",
+    "title": "The Exorcist",
+    "distributor": "Warner Bros",
+    "director": "William Friedkin",
+    "year": 1973,
+    "classification": "R",
+    "rating": 8.1,
+    "runtime": 122,
+    "genres": [
+      "Horror"
+    ],
+    "cast": [
+      {
+        "name": "Linda Blair",
+        "role": {
+          "character": "Regan MacNeil",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Jason Miller",
+        "role": {
+          "character": "Father Damien Karras",
+          "role_type": "Lead"
+        }
+      },
+      {
+        "name": "Max von Sydow",
+        "role": {
+          "character": "Father Lankester Merrin",
+          "role_type": "Support"
+        }
+      },
+      {
+        "name": "Ellen Burstyn",
+        "role": {
+          "character": "Chris MacNeil",
+          "role_type": "Lead"
+        }
+      }
+    ],
+    "tech_specifications": {
+      "resolution": "4K-UHD",
+      "audio_tracks": [
+        "en-US",
+        "es-MX"
+      ],
+      "subtitles": [
+        "en-US"
+      ]
+    }
+  }
+]

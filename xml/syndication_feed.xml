@@ -1,0 +1,786 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CineverseCloud>
+    <movies>
+        <movie id="MOV-01" distributor="Warner Bros">
+            <title>The Exorcist</title>
+            <genres>
+                <genre>Horror</genre>
+            </genres>
+            <director awards="Oscar">William Friedkin</director>
+            <year>1973</year>
+            <classification>R</classification>
+            <rating>8.1</rating>
+            <runtime>122</runtime>
+            <tech_specifications>
+                <resolution>4K-UHD</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Linda Blair</name>
+                    <role>
+                        <character>Regan MacNeil</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Jason Miller</name>
+                    <role>
+                        <character>Father Damien Karras</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Max von Sydow</name>
+                    <role>
+                        <character>Father Lankester Merrin</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Ellen Burstyn</name>
+                    <role>
+                        <character>Chris MacNeil</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-02" distributor="Universal Pictures">
+            <title>The Odyssey</title>
+            <genres>
+                <genre>Action</genre>
+                <genre>Adventure</genre>
+                <genre>Fantasy</genre>
+            </genres>
+            <director awards="Oscar">Christopher Nolan</director>
+            <year>2026</year>
+            <classification>PG-13</classification>
+            <rating>8.5</rating>
+            <runtime>165</runtime>
+            <tech_specifications>
+                <resolution>4K-UHD</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Matt Damon</name>
+                    <role>
+                        <character>Odysseus</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Tom Holland</name>
+                    <role>
+                        <character>Telemachus</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Anne Hathaway</name>
+                    <role>
+                        <character>Penelope</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Zendaya</name>
+                    <role>
+                        <character>Athena</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-03" distributor="Buena Vista Pictures">
+            <title>Toy Story</title>
+            <genres>
+                <genre>Animation</genre>
+                <genre>Adventure</genre>
+                <genre>Comedy</genre>
+            </genres>
+            <director awards="Oscar">John Lasseter</director>
+            <year>1995</year>
+            <classification>G</classification>
+            <rating>8.3</rating>
+            <runtime>81</runtime>
+            <tech_specifications>
+                <resolution>4K-UHD</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Tom Hanks</name>
+                    <role>
+                        <character>Woody</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Tim Allen</name>
+                    <role>
+                        <character>Buzz Lightyear</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Don Rickles</name>
+                    <role>
+                        <character>Mr. Potato Head</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Jim Varney</name>
+                    <role>
+                        <character>Slinky Dog</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-04" distributor="Orion Pictures">
+            <title>The Terminator</title>
+            <genres>
+                <genre>Action</genre>
+                <genre>Sci-Fi</genre>
+            </genres>
+            <director awards="Oscar">James Cameron</director>
+            <year>1984</year>
+            <classification>R</classification>
+            <rating>8.1</rating>
+            <runtime>107</runtime>
+            <tech_specifications>
+                <resolution>4K-UHD</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Arnold Schwarzenegger</name>
+                    <role>
+                        <character>The Terminator</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Linda Hamilton</name>
+                    <role>
+                        <character>Sarah Connor</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Michael Biehn</name>
+                    <role>
+                        <character>Kyle Reese</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Paul Winfield</name>
+                    <role>
+                        <character>Lt. Ed Traxler</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-05" distributor="Newmarket Films">
+            <title>The Passion of the Christ</title>
+            <genres>
+                <genre>Drama</genre>
+            </genres>
+            <director awards="Oscar">Mel Gibson</director>
+            <year>2004</year>
+            <classification>R</classification>
+            <rating>7.2</rating>
+            <runtime>127</runtime>
+            <tech_specifications>
+                <resolution>1080p-FHD</resolution>
+                <audio_tracks>
+                    <audio>arc</audio>
+                    <audio>la</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Jim Caviezel</name>
+                    <role>
+                        <character>Jesus Christ</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Maia Morgenstern</name>
+                    <role>
+                        <character>Mary</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Christo Jivkov</name>
+                    <role>
+                        <character>John</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Monica Bellucci</name>
+                    <role>
+                        <character>Mary Magdalene</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-06" distributor="New Line Cinema">
+            <title>The Butterfly Effect</title>
+            <genres>
+                <genre>Drama</genre>
+                <genre>Sci-Fi</genre>
+                <genre>Thriller</genre>
+            </genres>
+            <director>Eric Bress</director>
+            <year>2004</year>
+            <classification>R</classification>
+            <rating>7.6</rating>
+            <runtime>113</runtime>
+            <tech_specifications>
+                <resolution>1080p-FHD</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Ashton Kutcher</name>
+                    <role>
+                        <character>Evan Treborn</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Amy Smart</name>
+                    <role>
+                        <character>Kayleigh Miller</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Melora Walters</name>
+                    <role>
+                        <character>Andrea Treborn</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Elden Henson</name>
+                    <role>
+                        <character>Lenny Kagan</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-07" distributor="Warner Bros">
+            <title>Inception</title>
+            <genres>
+                <genre>Action</genre>
+                <genre>Adventure</genre>
+                <genre>Sci-Fi</genre>
+            </genres>
+            <director awards="Oscar">Christopher Nolan</director>
+            <year>2010</year>
+            <classification>PG-13</classification>
+            <rating>8.8</rating>
+            <runtime>148</runtime>
+            <tech_specifications>
+                <resolution>4K-HDR</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Leonardo DiCaprio</name>
+                    <role>
+                        <character>Dom Cobb</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Joseph Gordon-Levitt</name>
+                    <role>
+                        <character>Arthur</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Elliot Page</name>
+                    <role>
+                        <character>Ariadne</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Tom Hardy</name>
+                    <role>
+                        <character>Eames</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-08" distributor="CJ Entertainment">
+            <title>Parasite</title>
+            <genres>
+                <genre>Drama</genre>
+                <genre>Thriller</genre>
+            </genres>
+            <director awards="Oscar">Bong Joon-ho</director>
+            <year>2019</year>
+            <classification>R</classification>
+            <rating>8.5</rating>
+            <runtime>132</runtime>
+            <tech_specifications>
+                <resolution>4K-HDR</resolution>
+                <audio_tracks>
+                    <audio>ko-KR</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Song Kang-ho</name>
+                    <role>
+                        <character>Kim Ki-taek</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Lee Sun-kyun</name>
+                    <role>
+                        <character>Park Dong-ik</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Cho Yeo-jeong</name>
+                    <role>
+                        <character>Choi Yeon-gyo</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Choi Woo-shik</name>
+                    <role>
+                        <character>Kim Ki-woo</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-09" distributor="Warner Bros">
+            <title>The Polar Express</title>
+            <genres>
+                <genre>Animation</genre>
+                <genre>Adventure</genre>
+                <genre>Family</genre>
+            </genres>
+            <director awards="Oscar">Robert Zemeckis</director>
+            <year>2004</year>
+            <classification>G</classification>
+            <rating>6.6</rating>
+            <runtime>100</runtime>
+            <tech_specifications>
+                <resolution>4K-UHD</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Tom Hanks</name>
+                    <role>
+                        <character>Hero Boy / Conductor / Santa Claus</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Daryl Sabara</name>
+                    <role>
+                        <character>Hero Boy (Voice)</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Nona Gaye</name>
+                    <role>
+                        <character>Hero Girl</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Eddie Deezen</name>
+                    <role>
+                        <character>Know-It-All</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-10" distributor="Universal Pictures">
+            <title>Oppenheimer</title>
+            <genres>
+                <genre>Biography</genre>
+                <genre>Drama</genre>
+                <genre>History</genre>
+            </genres>
+            <director awards="Oscar">Christopher Nolan</director>
+            <year>2023</year>
+            <classification>R</classification>
+            <rating>8.3</rating>
+            <runtime>180</runtime>
+            <tech_specifications>
+                <resolution>4K-HDR</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Cillian Murphy</name>
+                    <role>
+                        <character>J. Robert Oppenheimer</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Emily Blunt</name>
+                    <role>
+                        <character>Kitty Oppenheimer</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Matt Damon</name>
+                    <role>
+                        <character>Leslie Groves</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Robert Downey Jr.</name>
+                    <role>
+                        <character>Lewis Strauss</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-11" distributor="Warner Bros">
+            <title>Barbie</title>
+            <genres>
+                <genre>Adventure</genre>
+                <genre>Comedy</genre>
+                <genre>Fantasy</genre>
+            </genres>
+            <director>Greta Gerwig</director>
+            <year>2023</year>
+            <classification>PG-13</classification>
+            <rating>6.8</rating>
+            <runtime>114</runtime>
+            <tech_specifications>
+                <resolution>4K-HDR</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Margot Robbie</name>
+                    <role>
+                        <character>Barbie</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Ryan Gosling</name>
+                    <role>
+                        <character>Ken</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>America Ferrera</name>
+                    <role>
+                        <character>Gloria</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Will Ferrell</name>
+                    <role>
+                        <character>CEO of Mattel</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-12" distributor="New Line Cinema">
+            <title>The Mask</title>
+            <genres>
+                <genre>Action</genre>
+                <genre>Comedy</genre>
+                <genre>Crime</genre>
+            </genres>
+            <director>Chuck Russell</director>
+            <year>1994</year>
+            <classification>PG-13</classification>
+            <rating>6.9</rating>
+            <runtime>101</runtime>
+            <tech_specifications>
+                <resolution>1080p-FHD</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Jim Carrey</name>
+                    <role>
+                        <character>Stanley Ipkiss / The Mask</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Cameron Diaz</name>
+                    <role>
+                        <character>Tina Carlyle</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Peter Riegert</name>
+                    <role>
+                        <character>Lt. Mitch Kellaway</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Peter Greene</name>
+                    <role>
+                        <character>Dorian Tyrell</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-13" distributor="20th Century Fox">
+            <title>Home Alone</title>
+            <genres>
+                <genre>Comedy</genre>
+                <genre>Family</genre>
+            </genres>
+            <director>Chris Columbus</director>
+            <year>1990</year>
+            <classification>PG</classification>
+            <rating>7.7</rating>
+            <runtime>103</runtime>
+            <tech_specifications>
+                <resolution>4K-UHD</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Macaulay Culkin</name>
+                    <role>
+                        <character>Kevin McCallister</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Joe Pesci</name>
+                    <role>
+                        <character>Harry Lyme</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Daniel Stern</name>
+                    <role>
+                        <character>Marv Murchins</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Catherine O'Hara</name>
+                    <role>
+                        <character>Kate McCallister</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-14" distributor="Sony Pictures Classics">
+            <title>Whiplash</title>
+            <genres>
+                <genre>Drama</genre>
+                <genre>Music</genre>
+            </genres>
+            <director awards="Oscar">Damien Chazelle</director>
+            <year>2014</year>
+            <classification>R</classification>
+            <rating>8.5</rating>
+            <runtime>106</runtime>
+            <tech_specifications>
+                <resolution>4K-HDR</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Miles Teller</name>
+                    <role>
+                        <character>Andrew Neiman</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>J.K. Simmons</name>
+                    <role>
+                        <character>Terence Fletcher</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Paul Reiser</name>
+                    <role>
+                        <character>Jim Neiman</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Melissa Benoist</name>
+                    <role>
+                        <character>Nicole</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+
+        <movie id="MOV-15" distributor="Universal Pictures">
+            <title>The Fast and the Furious</title>
+            <genres>
+                <genre>Action</genre>
+                <genre>Crime</genre>
+                <genre>Thriller</genre>
+            </genres>
+            <director>Rob Cohen</director>
+            <year>2001</year>
+            <classification>PG-13</classification>
+            <rating>6.8</rating>
+            <runtime>106</runtime>
+            <tech_specifications>
+                <resolution>4K-UHD</resolution>
+                <audio_tracks>
+                    <audio>en-US</audio>
+                    <audio>es-MX</audio>
+                </audio_tracks>
+                <subtitles>en-US</subtitles>
+            </tech_specifications>
+            <cast>
+                <actor>
+                    <name>Paul Walker</name>
+                    <role>
+                        <character>Brian O'Conner</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Vin Diesel</name>
+                    <role>
+                        <character>Dominic Toretto</character>
+                        <role_type>Lead</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Michelle Rodriguez</name>
+                    <role>
+                        <character>Letty Ortiz</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+                <actor>
+                    <name>Jordana Brewster</name>
+                    <role>
+                        <character>Mia Toretto</character>
+                        <role_type>Support</role_type>
+                    </role>
+                </actor>
+            </cast>
+        </movie>
+    </movies>
+</CineverseCloud>
+<!-- 
+Consultas XPath: Dos Consultas XPath: 
+1) Obtener títulos en resolución «4K-HDR» con pista de audio «es-MX»; 
+
+2) Extraer directores con atributo de premio en películas del género «Sci-Fi».
+
+Transformación XQuery: 
+
+Una Expresión XQuery FLWOR: Filtrar películas con calificación crítica
+mayor a 7.5, ordenarlas descendentemente por año de estreno y generar una salida XML/JSON
+limpia lista para ingesta en MongoDB.
+-->

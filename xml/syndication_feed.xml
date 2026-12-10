@@ -772,15 +772,3 @@
         </movie>
     </movies>
 </CineverseCloud>
-<!-- 
-Consultas XPath: Dos Consultas XPath: 
-1) Obtener títulos en resolución «4K-HDR» con pista de audio «es-MX»; 
-
-2) Extraer directores con atributo de premio en películas del género «Sci-Fi».
-
-Transformación XQuery: 
-
-Una Expresión XQuery FLWOR: Filtrar películas con calificación crítica
-mayor a 7.5, ordenarlas descendentemente por año de estreno y generar una salida XML/JSON
-limpia lista para ingesta en MongoDB.
--->

@@ -67,14 +67,106 @@ db.playback_sessions.createIndex(
 | **`nReturned`** | `3` | `3` | Mismo resultado exacto |
 | **`totalKeysExamined`** | `0` | `3` | Acceso directo a las 3 claves coincidentes |
 | **`totalDocsExamined`** | `20` (100% de la colección) | `3` (15% de la colección) | **85% menos documentos leídos** (escala a >99% en producción) |
+| **`executionTimeMillis`** | `23 ms` | `10 ms` | **56.5% menos tiempo de ejecución** en ejecución local |
 | **Etapa `SORT` en memoria** | Sí | No | El índice ya entrega los resultados ordenados por `started_at: -1` |
 
 ### Evidencia de ejecución local (`mongosh mongodb/04_indexation_explain.js`)
-> *(Opcional: pega aquí la salida textual exacta de tu terminal al ejecutar `mongosh mongodb/04_indexation_explain.js` para incluir tu `executionTimeMillis` real.)*
 
 ```text
-# Ejecutar para capturar evidencia exacta:
-# mongosh mongodb/04_indexation_explain.js
+=== OPTIMIZACIÓN CON ÍNDICE COMPUESTO Y explain('executionStats') ===
+
+>> Índices secundarios eliminados en 'playback_sessions'.
+
+--- ANTES DEL ÍNDICE (Sin índice compuesto) ---
+Plan ganador (etapas): SORT -> COLLSCAN
+nReturned:             3
+totalKeysExamined:     0
+totalDocsExamined:     20
+executionTimeMillis:   23 ms
+
+Detalle winningPlan:
+{
+  isCached: false,
+  stage: 'SORT',
+  sortPattern: {
+    started_at: -1
+  },
+  memLimit: 104857600,
+  type: 'simple',
+  inputStage: {
+    stage: 'COLLSCAN',
+    filter: {
+      '$and': [
+        {
+          country: {
+            '$eq': 'MX'
+          }
+        },
+        {
+          user_id: {
+            '$eq': 'USR-01'
+          }
+        }
+      ]
+    },
+    nss: 'cineverse_db.playback_sessions',
+    direction: 'forward'
+  }
+}
+
+>> Creando índice compuesto { country: 1, user_id: 1, started_at: -1 }...
+Índice creado: idx_country_user_startedAt
+
+--- DESPUÉS DEL ÍNDICE (Con índice compuesto) ---
+Plan ganador (etapas): FETCH -> IXSCAN (idx_country_user_startedAt)
+nReturned:             3
+totalKeysExamined:     3
+totalDocsExamined:     3
+executionTimeMillis:   10 ms
+
+Detalle winningPlan:
+{
+  isCached: false,
+  stage: 'FETCH',
+  nss: 'cineverse_db.playback_sessions',
+  inputStage: {
+    stage: 'IXSCAN',
+    nss: 'cineverse_db.playback_sessions',
+    keyPattern: {
+      country: 1,
+      user_id: 1,
+      started_at: -1
+    },
+    indexName: 'idx_country_user_startedAt',
+    isMultiKey: false,
+    multiKeyPaths: {
+      country: [],
+      user_id: [],
+      started_at: []
+    },
+    isUnique: false,
+    isSparse: false,
+    isPartial: false,
+    indexVersion: 2,
+    direction: 'forward',
+    indexBounds: {
+      country: [
+        '["MX", "MX"]'
+      ],
+      user_id: [
+        '["USR-01", "USR-01"]'
+      ],
+      started_at: [
+        '[MaxKey, MinKey]'
+      ]
+    }
+  }
+}
+
+=== RESUMEN COMPARATIVO ===
+Documentos examinados: 20 -> 3
+Claves de índice:      0 -> 3
+Etapas:                SORT -> COLLSCAN  ==>  FETCH -> IXSCAN (idx_country_user_startedAt)
 ```
 
 ---

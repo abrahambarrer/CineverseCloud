@@ -35,7 +35,7 @@ let $result := array {
 }
 
 return file:write(
-  "D:/Cursos/CineverseCloud/xml/movies.json",
+  file:resolve-path("movies.json", file:base-dir()),
   $result,
   map { "method": "json", "indent": "yes" }
 )
